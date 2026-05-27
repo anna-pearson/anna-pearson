@@ -4,7 +4,7 @@ QA Engineer with a background in game AI engineering, pivoting into quality assu
 
 ## What I'm building
 
-**[Playwright Test Suite](https://github.com/anna-pearson/playwright-test-suite)** — 1,058 automated tests for a web application, covering:
+**[Playwright Test Suite](https://github.com/anna-pearson/playwright-test-suite)** — 1,083 automated tests for a web application, covering:
 - Cross-browser E2E testing (Chromium, Firefox, WebKit, mobile)
 - API testing with contract validation (zod schemas)
 - Security testing (XSS, injection, path traversal, prototype pollution)
@@ -13,7 +13,7 @@ QA Engineer with a background in game AI engineering, pivoting into quality assu
 - Load and stress testing (k6, up to 200 concurrent users)
 - Visual regression testing (screenshot baselines)
 - Containerized execution (Docker multi-stage builds)
-- CI/CD pipeline (GitHub Actions, 3 parallel jobs)
+- CI/CD pipeline (GitHub Actions, 4-job pipeline)
 - Professional documentation (test plans, bug reports, coverage matrix)
 
 **[QA Agent](https://github.com/anna-pearson/qa-agent)** — AI-powered CLI tool that generates, reviews, and auto-fixes Playwright tests using Claude API with an agentic tool-use loop.
