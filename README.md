@@ -16,11 +16,13 @@ QA Engineer with a background in game AI engineering, pivoting into quality assu
 - CI/CD pipeline (GitHub Actions, 4-job pipeline)
 - Professional documentation (test plans, bug reports, coverage matrix)
 
+**[QA Metrics Database](https://github.com/anna-pearson/qa-metrics-db)** — PostgreSQL database modeling test execution data from the Playwright suite above, with 80K+ rows of realistic seed data and 15 analytical SQL queries (CTEs, window functions, PERCENTILE_CONT, NTILE, LAG).
+
 **[QA Agent](https://github.com/anna-pearson/qa-agent)** — AI-powered CLI tool that generates, reviews, and auto-fixes Playwright tests using Claude API with an agentic tool-use loop.
 
 ## Tech
 
-Playwright, TypeScript, Docker, GitHub Actions, k6, axe-core, zod, Express, Node.js
+Playwright, TypeScript, PostgreSQL, SQL, Docker, GitHub Actions, k6, axe-core, zod, Express, Node.js
 
 ## Background
 
