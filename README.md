@@ -18,6 +18,8 @@ QA Engineer with a background in game AI engineering, pivoting into quality assu
 
 **[QA Metrics Database](https://github.com/anna-pearson/qa-metrics-db)** — PostgreSQL database modeling test execution data from the Playwright suite above, with 80K+ rows of realistic seed data and 15 analytical SQL queries (CTEs, window functions, PERCENTILE_CONT, NTILE, LAG).
 
+**[Game Test Automation Database](https://github.com/anna-pearson/game-test-db)** — PostgreSQL database modeling automated test execution for a AAA action game across 6 platforms, 23 hardware configs, and 120 builds. 112K+ test results, FPS/memory benchmarks, crash reports, and 15 analytical queries (LAG trend detection, NTILE scoring, rolling averages).
+
 **[QA Agent](https://github.com/anna-pearson/qa-agent)** — AI-powered CLI tool that generates, reviews, and auto-fixes Playwright tests using Claude API with an agentic tool-use loop.
 
 ## Tech
